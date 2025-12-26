@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Internships</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <h2 class="logo">Internship</h2>
+        <ul>
+            <li><a href="admin-dashboard.html" class="nav-link">🏠 Dashboard</a></li>
+            <li><a href="post-internship.html" class="nav-link">➕ Post Internship</a></li>
+            <li><a href="manage-internships.html" class="nav-link">📋 Manage Internships</a></li>
+            <li><a href="view-applications.html" class="nav-link">📩 View Applications</a></li>
+            <li><a href="assign-tasks.html" class="nav-link">📝 Assign Tasks</a></li>
+            <li><a href="track-progress.html" class="nav-link">📊 Track Progress</a></li>
+            <li onclick="logout()" class="nav-link" style="cursor:pointer; margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">🚪 Logout</li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <nav class="top-nav">
+            <div></div>
+            <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙</button>
+        </nav>
+
+        <header>
+            <h1>Manage Posted Internships</h1>
+            <p>View or remove current internship openings</p>
+        </header>
+
+        <section class="dashboard" id="adminInternshipList">
+            </section>
+    </main>
+</div>
+</body>
+</html>

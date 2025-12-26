@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Post Internship</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+    <h2 class="logo">Internship</h2>
+    <ul>
+        <li><a href="admin-dashboard.html" class="nav-link">🏠 Dashboard</a></li>
+        <li><a href="post-internship.html" class="nav-link">➕ Post Internship</a></li>
+        <li><a href="manage-internships.html" class="nav-link">📋 Manage Internships</a></li>
+        <li><a href="view-applications.html" class="nav-link">📩 View Applications</a></li>
+        <li><a href="assign-tasks.html" class="nav-link">📝 Assign Tasks</a></li>
+        <li><a href="track-progress.html" class="nav-link">📊 Track Progress</a></li>
+        <li onclick="logout()" class="nav-link" style="cursor:pointer; margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">🚪 Logout</li>
+    </ul>
+</aside>
+    <main class="main-content">
+        <nav class="top-nav">
+            <div></div>
+            <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙</button>
+        </nav>
+        <header>
+            <h1>Post New Opportunity</h1>
+            <p>Fill out the details to list a new internship</p>
+        </header>
+
+        <section class="auth-page" style="min-height: auto; padding: 40px 0;">
+            <div class="auth-container" style="box-shadow: 0 10px 25px rgba(0,0,0,0.1);">
+                <form id="postInternshipForm" class="auth-form">
+                    <label>Internship Title</label>
+                    <input type="text" id="intTitle" placeholder="e.g. Frontend Developer" required>
+
+                    <label>Description</label>
+                    <textarea id="intDesc" rows="6" style="width:100%; padding:12px; border:1px solid #ccc; border-radius:8px; margin-top:8px; font-family: inherit;" placeholder="Describe the roles, responsibilities, and requirements..." required></textarea>
+
+                    <button type="submit" style="margin-top: 20px;">Post Opportunity</button>
+                    <button type="button" onclick="window.location.href='admin-dashboard.html'" style="background: #64748b; margin-top:10px;">Back to Dashboard</button>
+                </form>
+            </div>
+        </section>
+    </main>
+</div>
+</body>
+</html>

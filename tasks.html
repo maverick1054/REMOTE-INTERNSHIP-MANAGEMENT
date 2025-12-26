@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View Tasks</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <h2 class="logo">Internship</h2>
+        <ul>
+            <li><a href="student-dashboard.html" class="nav-link">🏠 Dashboard</a></li>
+            <li><a href="apply.html" class="nav-link">📝 Apply Internship</a></li>
+            <li><a href="tasks.html" class="nav-link">📂 View Tasks</a></li>
+            <li><a href="feedback.html" class="nav-link">⭐ Feedback</a></li>
+            <li onclick="logout()" class="nav-link" style="cursor:pointer;">🚪 Logout</li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <nav class="top-nav">
+            <div></div>
+            <button class="theme-btn" onclick="toggleTheme()" id="themeBtn">🌙</button>
+        </nav>
+        <header>
+            <h1>Assigned Tasks</h1>
+            <p>Track your daily responsibilities</p>
+        </header>
+
+        <section class="dashboard" id="taskList">
+            <div class="card">
+                <h3>Welcome to your Task Board</h3>
+                <p>Once an admin assigns you a task, it will appear here. Currently, you have no pending tasks.</p>
+            </div>
+        </section>
+    </main>
+</div>
+</body>
+</html>

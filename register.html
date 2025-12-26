@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="auth-page">
+
+<div class="auth-container">
+    <h2>Registration</h2>
+
+    <form id="regForm" class="auth-form">
+        <label>Name</label>
+        <input type="text" id="regName" placeholder="Enter Name" required>
+
+        <label>Email</label>
+        <input type="email" id="regEmail" placeholder="example@domain.com" required>
+        <small class="hint">Email must contain @ symbol</small>
+
+        <label>Password</label>
+        <input type="password" id="regPassword" placeholder="Enter Password" required>
+
+        <label>Role</label>
+        <select id="regRole" required>
+            <option value="">Select Role</option>
+            <option>Student</option>
+            <option>Admin</option>
+        </select>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html>
